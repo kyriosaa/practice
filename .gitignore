@@ -117,3 +117,7 @@ ntut/ntut_dl/hw02/valid/
 ntut/ntut_dl/hw02/test/
 ntut/ntut_dl/hw02/runs/
 ntut/ntut_dl/hw02/weights/
+ntut/ntut_dl/hw03/*.mp4
+ntut/ntut_dl/hw03/*.webm
+ntut/ntut_dl/hw03/*.mov
+ntut/ntut_dl/hw03/tornado_G10_114998411
