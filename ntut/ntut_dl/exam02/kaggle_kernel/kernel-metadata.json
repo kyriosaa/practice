@@ -1,0 +1,13 @@
+{
+  "id": "phongjirakul/stardrop-ppo-train",
+  "title": "stardrop-ppo-train",
+  "code_file": "stardrop_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": ["115-1-dl-app-final"],
+  "kernel_sources": []
+}

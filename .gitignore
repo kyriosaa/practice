@@ -112,6 +112,13 @@ ntut/ntut_dl/exam01/data/
 ntut/ntut_dl/exam01/runs/
 ntut/ntut_dl/exam01/weights/
 ntut/ntut_dl/exam01/submissions/*.pt
+ntut/ntut_dl/exam02/data/
+ntut/ntut_dl/exam02/runs/
+ntut/ntut_dl/exam02/weights/
+ntut/ntut_dl/exam02/submissions/*.pt
+ntut/ntut_dl/exam02/kaggle_out
+ntut/ntut_dl/exam02/*.zip
+ntut/ntut_dl/exam02/handin/*.zip
 ntut/ntut_dl/hw02/train/
 ntut/ntut_dl/hw02/valid/
 ntut/ntut_dl/hw02/test/
